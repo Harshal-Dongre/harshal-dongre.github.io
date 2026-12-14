@@ -1,0 +1,29 @@
+---
+title: "Harshal Dongre"
+subtitle: "Computational Chemical Engineer · Multiphase Thermodynamics, Kinetics & Scientific Software"
+toc: false
+---
+
+I build first-principles thermodynamic models, multiscale molecular simulations, and modular scientific software for process and energy R&D. My work bridges electronic structure, molecular dynamics, and macroscopic phase/kinetic modeling to replace heavy empirical parameter fitting with physically grounded frameworks.
+
+* **Experience:** Former Ad-Hoc Assistant Professor in Chemical Engineering, **VNIT Nagpur** (Jul 2025 – May 2026).
+* **Education:** Ph.D. in Chemical Engineering, **IIT Kharagpur** (Dec 2024).
+* **Core Focus:** Multiphase phase equilibria, coupled thermo-kinetics in porous media, classical MD, periodic & molecular DFT, and Python numerical solvers.
+
+## Core Pillars
+
+### First-Principles Thermodynamics & Kinetics
+Formulated deparameterized crystallographic and noncovalent-interaction phase models alongside coupled porous-media kinetic frameworks, validated across **500+ experimental equilibrium points (less than 5% average deviation)** and **9,000+ minutes of kinetic data**.
+
+### Molecular & Electronic Scale Simulation
+Built classical MD and periodic/molecular DFT workflows from scratch on Linux HPC clusters to resolve nucleation, structural transitions, interfacial transport, and electrolyte inhibition.
+
+### Reproducible Scientific Software
+Developing `HydratEx`, an open-source, modular Python CLI engine translating statistical-mechanical phase equilibrium routines into clean, schema-validated, low-latency software.
+
+## Explore
+
+* **[Research](research.qmd)** — Multiscale modeling methodologies, physical formulations, and validation benchmarks.
+* **[HydratEx](hydratex.qmd)** — Software architecture, CLI workflows, execution benchmarks, and development roadmap.
+* **[Publications](publications.qmd)** — Peer-reviewed studies grouped across thermodynamics, thermo-kinetics, and molecular dynamics.
+* **[Resume](resume.qmd)** — Concise academic, computational, and teaching record.

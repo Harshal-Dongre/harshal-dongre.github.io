@@ -1,0 +1,56 @@
+
+---
+title: "Harshal Dongre"
+subtitle: "Computational Chemical Engineer"
+format:
+  html:
+    toc: false
+  pdf:
+    geometry: margin=0.65in
+---
+
+**Amravati, Maharashtra, India** (Open to Relocation & Remote R&D) · [Email](mailto:harshal25dongre@gmail.com) · [GitHub](https://github.com/Harshal-Dongre) · [Google Scholar](https://scholar.google.com/citations?user=u4tvaU4AAAAJ&hl=en) · [LinkedIn](http://www.linkedin.com/in/harshal-dongre)
+
+
+## Summary
+
+Computational Chemical Engineer (Ph.D., IIT Kharagpur) building physics-based thermodynamic, kinetic, and molecular models alongside fast scientific Python software (`HydratEx`) for R&D. Doctoral and research work spans **500+ equilibrium points (<5% average deviation)**, **9,000+ minutes of kinetic data**, and **10+ peer-reviewed publications** across *AIChE Journal*, *IECR*, *Crystal Growth & Design*, *Scientific Reports*, and *J. Phys. Chem. A*.
+
+## Technical Skills
+
+- **Thermodynamics & Kinetics:** Multiphase equilibria (VLE/SLE, clathrate hydrates), equations of state, activity models, statistical mechanics (vdW–P), electrolyte effects, porous-media & surface-renewal kinetics, nonlinear & hybrid optimization (PSO–simplex, GA).
+- **Flowsheet & Molecular Modeling:** Aspen Plus property/flowsheet cross-validation and oil & gas flow assurance; classical MD (`GROMACS`), periodic DFT (`Quantum ESPRESSO`), molecular quantum chemistry (`ORCA`, `GAMESS`), topological wave-function analysis (`QTAIM`, `Multiwfn`, `Critic2`).
+- **Scientific Software & Tooling:** Python (`NumPy`, `SciPy`, `Pandas`, `Numba`, `Pydantic`, `PyYAML`, `Typer`, `Rich`, `Plotext`, `Streamlit`, `pytest`), MATLAB, SQL/SQLite, Bash/Linux CLI, Git/GitHub, Quarto.
+
+## Featured Software
+
+### HydratEx — Modular CLI Thermodynamic Simulation Engine
+*Lead Developer* | *2026 – Present* | [GitHub](https://github.com/Harshal-Dongre/HydratEx)
+
+- **Solvers & Sweep Performance:** Built a modular CLI engine for pure-guest vdW–P hydrate calculations with pluggable EoS (`Peng-Robinson`, `Patel-Teja`), activity models (`UNIQUAC`, `Ideal`), and hydrate phases using `Numba` and `SciPy`, running **~65 ms** end-to-end for a single point and **~1,650 ms** across a 600-point sweep.
+- **Validation & In-Memory Lookup:** Enforced input schemas with `Pydantic` and `PyYAML`, eliminated disk I/O during component/bounds lookup via an in-memory `SQLite` store, and verified numerical behavior with `pytest`, with electrolyte, deparameterized/NCI, and kinetic modules scoped as future extensions.
+
+## Experience
+
+### Ad-Hoc Assistant Professor, Department of Chemical Engineering
+**VNIT Nagpur** | *Jul 2025 – May 2026*
+
+- **Undergraduate Teaching & Labs:** Taught *Mass Transfer* (lectures and labs), *Process Modeling & Simulation*, *Chemical Process Technology*, and *Industrial Waste Treatment*.
+- **Numerical & Error Workflows:** Built object-oriented Python numerical solvers, root-finding routines, and structured error/uncertainty analysis into coursework and final-year engineering projects.
+
+### Ph.D. Researcher & Teaching Assistant, Department of Chemical Engineering
+**IIT Kharagpur** | *Jul 2016 – Dec 2024*
+
+- **Parameter Reduction & Convergence:** Formulated multiphase equilibrium and deparameterized/NCI-informed clathrate models across pure, mixed-guest, and electrolyte systems—cutting **6–8 empirical parameters** via symmetry constraints and achieving **100% convergence across 75+ edge-case regimes** against experimental and Aspen Plus data, including regimes where CSMGem failed to converge.
+- **Coupled Thermo-Kinetics:** Modeled transient hydrate formation and dissociation in MATLAB across porous media, particle/pore irregularity, surface renewal, and GA-fitted kinetics.
+- **From-Scratch HPC, MD & Electronic Structure:** Built Linux HPC workflows from scratch for `GROMACS` molecular dynamics, DFT, and `QTAIM` analyses covering hydrate growth, $\text{CH}_4$–$\text{CO}_2$ exchange, and intermolecular interactions.
+
+## Selected Presentation
+
+- *Phase Equilibrium Prediction for Gas Hydrate: Comparing Equation of State Models*. **2019 AIChE Annual Meeting**, Orlando, FL.
+
+## Education
+
+- **Ph.D. in Chemical Engineering** — *Indian Institute of Technology (IIT) Kharagpur*, Dec 2024
+- **M.Tech. in Chemical Engineering** — *Birla Institute of Technology and Science, Pilani Campus*, 2016
+- **B.Tech. in Chemical Engineering** — *Pune University*, 2014

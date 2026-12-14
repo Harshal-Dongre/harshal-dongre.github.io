@@ -1,0 +1,114 @@
+---
+toc-title: "Research Areas"
+---
+
+
+## Phase Equilibria & Quantum-Informed Thermodynamics
+
+
+### Proposing Crystallographic Theory to Deparameterize Hydrate Phase Description: Physical Insights and Validation
+
+*Industrial & Engineering Chemistry Research, 62(51), 22081-22092. [DOI](https://doi.org/10.1021/acs.iecr.3c02991)*
+
+Introduces a crystallographic theory approach to estimate guest–guest and guest–host lattice contributions stochastically without heavy empirical parameter fitting.
+
+* **Challenge:** Six decades of parameter-heavy clathrate phase models and ad-hoc parameter reduction yield non-unique parameter sets and narrow transferability.
+* **Contribution:** Establishes a deparameterized hydrate phase formulation grounded in crystallographic lattice interactions across single/mixed guests and pure/saline water.
+* **Outcome:** Validated across 48 systems spanning sI and sII hydrates, pure to multi-salt brines, and single to multiple guests.
+
+
+
+### Formulating Noncovalent Interactions to Predict Structural Transition in Mixed Guest Hydrates
+
+*AIChE Journal, 68(6), e17670. [DOI](https://doi.org/10.1002/aic.17670)*
+
+Combines B3LYP/6-31G(d) noncovalent interaction analysis (reduced density gradient) and spherical harmonics shape descriptors to model sI/sII structural transitions in mixed-guest hydrates.
+
+* **Challenge:** Hydrogen bonding, dispersion, van der Waals, and steric effects governing nonstoichiometric mixed-guest structural transitions are poorly captured in standard phase models.
+* **Contribution:** Pairs Kihara spherical cell van der Waals terms and ab initio hydrogen-bond terms with guest ionization potential and polarizability for dispersion.
+* **Outcome:** Outperforms existing models (including state equations, ab initio approaches, and CSMGem) across 26 mixed-guest hydrate systems.
+
+### Formulating Noncovalent Interactions for Gas Hydrates with Electrolytes: A New Approach of Stability Analysis
+
+*Industrial & Engineering Chemistry Research, 62(31), 12365-12380. [DOI](https://doi.org/10.1021/acs.iecr.3c01525)*
+
+Analyzes pure and mixed-guest hydrate lattices with salts at the B3LYP-D3+def2-SVPD level to map how guests and ions govern noncovalent stability.
+
+* **Challenge:** Predicting hydrate equilibrium pressures in electrolyte systems requires separating how guests and salts alter intermolecular forces in the lattice.
+* **Contribution:** Links guest effects (steric and hydrogen bonding) and salt effects (van der Waals and dispersion) to molecular properties in a unified hydrate phase model.
+* **Outcome:** Improves phase-equilibrium predictions over existing methods across 30 pure/mixed-guest and single/multi-salt systems.
+
+
+
+### Insight into the Thermo-Physics of Gas Hydrates: Three Phase Equilibrium in Presence of Electrolyte
+
+*The Journal of Chemical Thermodynamics, 150, 106182. [DOI](https://doi.org/10.1016/j.jct.2020.106182)*
+
+Models three-phase hydrate equilibrium in electrolyte solutions by combining UNIQUAC and Pitzer liquid activity models, a Patel–Teja vapor model, and a Klauda–Sandler hydrate model with stress and surface-energy corrections.
+
+* **Challenge:** Existing statistical thermodynamic models under-represent lattice distortion and interfacial instability caused by salt exclusion in electrolyte systems.
+* **Contribution:** Formulates salt-exclusion film instability using Poirier crystal creep stress and a modified Tolman surface-energy term, fitted via a hybrid PSO–simplex routine.
+* **Outcome:** Improves three-phase equilibrium accuracy (lower AARD) over conventional hydrate models in the presence of salts.
+
+### A Thermodynamic Framework to Identify Apposite Refrigerant Former for Hydrate-Based Applications
+
+*Scientific Reports, 12(1), 16688. [DOI](https://doi.org/10.1038/s41598-022-19557-y)*
+
+Evaluates refrigerants (R13, R14, R22, R23, R125, R134a, and R152a) via a van der Waals and Platteeuw model for hydrate-based load management and desalination.
+
+* **Challenge:** Scattered experimental datasets and proof-of-concept thermodynamic comparisons make selecting practical refrigerant hydrate formers difficult.
+* **Contribution:** Benchmarks phase equilibrium across pure water and $\text{NaCl}$, $\text{KCl}$, $\text{CaCl}_2$, and $\text{MgCl}_2$ brines alongside vapor pressure, compressibility, and dissociation enthalpy.
+* **Outcome:** Achieves mean %AARDs of 1.75% (pure water) and 2.68% (salts), identifying R152a as a strong candidate at 281 K / 0 wt% and 284 K / 3.5 wt%.
+
+
+## Coupled Thermo-Kinetic Modeling
+
+### Gas Hydrate Dynamics with Parameter-Free Clathrate Phase Description: Validation for Hydrate Formation and Dissociation
+
+*The Journal of Physical Chemistry A, 128(37), 7966-7981. [DOI](https://doi.org/10.1021/acs.jpca.4c03130)*
+
+Couples a parameter-free clathrate phase equilibrium model with a formation and dissociation kinetic framework for geological and process conditions.
+
+* **Challenge:** Highly parametric hydrate phase descriptions limit kinetic transferability across varying pore sizes, particle geometries, surface renewal, and salinity.
+* **Contribution:** Incorporates nanometer-pore effects, irregular particle/pore distributions, surface renewal, and nth-order phase kinetics optimized via genetic algorithms.
+* **Outcome:** Lowers AARD across formation and dissociation datasets spanning pure water, saltwater, and porous media compared to prior hydrate models.
+
+
+## Molecular Dynamics & Crystallography
+
+### Carbon Dioxide Hydrate Growth Dynamics and Crystallography in Pure and Saline Water
+
+*Crystal Growth & Design, 20(11), 7129-7140. [DOI](https://doi.org/10.1021/acs.cgd.0c00610)*
+
+Uses molecular dynamics simulations across $\text{CO}_2/\text{H}_2\text{O}$ ratios (1:5 to 1:18) and $\text{NaCl}$ concentrations (0.0–18.0 wt%) to track $\text{CO}_2$ hydrate growth and cage evolution via $F_{4\phi}$ and radial distribution functions.
+
+* **Challenge:** Connecting gas-to-water stoichiometry and salinity to cage formation ($5^{12}$, $5^{12}6^2$, $5^{12}6^4$) and growth rates for $\text{CO}_2$ capture, storage, and transport.
+* **Contribution:** Maps structural selectivity (pure sI), phase separation vs. incomplete conversion regimes, and first-coordination-shell water changes across salinity levels.
+* **Outcome:** Identifies 1:7 $\text{CO}_2/\text{H}_2\text{O}$ as optimal for ordered growth and shows higher salinity (7.0–18.0 wt%) inhibits growth by lowering aqueous $\text{CO}_2$ solubility.
+
+### Microscopic Molecular Insights into Hydrate Formation and Growth in Pure and Saline Water Environments
+
+*The Journal of Physical Chemistry A, 124(21), 4241-4252. [DOI](https://doi.org/10.1021/acs.jpca.0c00621)*
+
+Examines methane hydrate nucleation and growth across $\text{CH}_4/\text{H}_2\text{O}$ ratios (1:5 to 1:18) and $\text{NaCl}$ levels (0–5 wt%) at 50 MPa and 260 K using cage counts and $F_{4\phi}$.
+
+* **Challenge:** Spectroscopic and bulk studies leave molecular-level structural shifts and salinity effects during $\text{CH}_4$ hydrate growth under-resolved.
+* **Contribution:** Tracks small ($5^{12}$) and large ($5^{12}6^2$, $5^{12}6^4$) cage evolution across composition and salinity regimes.
+* **Outcome:** Finds 1:6 optimal in pure water, shows minor differences between pure water and 0.8–1.5 wt% $\text{NaCl}$ at 1:12, and observes sI/sII coexistence where lower $\text{CH}_4$ favors sII.
+
+### Microsecond Molecular Dynamics of Methane–Carbon Dioxide Swapping in Pure and Saline Water Environment
+
+*Scientific Reports, 12(1), 2634. [DOI](https://doi.org/10.1038/s41598-022-06583-z)*
+
+Runs microsecond molecular dynamics to compare direct $\text{CH}_4$ displacement against dissociation–reformation across three $\text{CO}_2$ replacement modes with and without free water and salt ions.
+
+* **Challenge:** Field and lab $\text{CH}_4$–$\text{CO}_2$ exchange data lack direct microsecond-scale mechanistic clarity across water-lean, water-present, and saline conditions.
+* **Contribution:** Contrasts pure displacement, mixed-hydrate shell growth on seed crystals, and salt-assisted destabilization/reformation pathways.
+* **Outcome:** Shows pure $\text{CO}_2$ swaps efficiently despite slow kinetics without free water, forms mixed layers with free water, and gains destabilization assistance from salt ions in brine.
+
+
+## Conference Presentations
+
+- **Dongre, H. J.**, & Jana, A. K. (2019, November). *Phase Equilibrium Prediction for Gas Hydrate: Comparing Equation of State Models*. **2019 AIChE Annual Meeting**, Orlando, FL.
+
+

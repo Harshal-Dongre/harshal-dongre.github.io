@@ -1,0 +1,51 @@
+project:
+  type: website
+  output-dir: docs         
+
+website:
+  title: "Harshal J. Dongre"
+  description: "Computational Thermodynamicist & Scientific Software Engineer"
+  navbar:
+    pinned: true
+    left:
+      - href: research.qmd
+        text: Research
+      - href: hydratex.qmd
+        text: HydratEx
+      - href: publications.qmd
+        text: Publications
+      - href: resume.qmd
+        text: Resume
+    right:
+      - icon: github
+        href: https://github.com/Harshal-Dongre
+        aria-label: GitHub
+      - icon: mortarboard-fill
+        href: https://scholar.google.com/citations?user=u4tvaU4AAAAJ&hl=en
+        aria-label: Google Scholar
+      - icon: linkedin
+        href: http://www.linkedin.com/in/harshal-dongre
+        aria-label: LinkedIn
+      - icon: envelope
+        href: mailto:harshal25dongre@gmail.com
+        aria-label: Email
+
+  page-footer:
+    center: "© 2026 Harshal J. Dongre • Built with Quarto"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    mermaid:
+      theme: neutral
+      look: classic
+    css: styles.css
+    smooth-scroll: true
+    link-external-newwindow: true
+    lightbox: auto
+    page-layout: full
+    toc: true
+    toc-depth: 3
+    toc-location: right

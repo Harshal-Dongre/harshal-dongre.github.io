@@ -1,0 +1,170 @@
+[
+  {
+    "objectID": "hydratex.html",
+    "href": "hydratex.html",
+    "title": "Harshal J. Dongre",
+    "section": "",
+    "text": "HydratEx is an open-source Python command-line simulation engine for gas hydrate phase-equilibrium calculations, grown out of my doctoral research in gas hydrate thermodynamics. Built from first principles with strict separation between numerical solvers, schema validation, and CLI execution, it provides a modular foundation for reproducible thermodynamic modeling.\n\nRepository: HydratEx (v0.1 baseline)\nStack: Python (NumPy, SciPy, Numba, Pydantic, PyYAML, Typer, Rich, pytest, SQLite)\nI/O & Outputs: Unit-aware inputs with structured CSV/JSON and tabular/plot outputs\nPerformance: Langmuir constant caching accelerates multiphase runs, alongside cold/hot CLI caching benchmarks"
+  },
+  {
+    "objectID": "hydratex.html#about",
+    "href": "hydratex.html#about",
+    "title": "Harshal J. Dongre",
+    "section": "",
+    "text": "HydratEx is an open-source Python command-line simulation engine for gas hydrate phase-equilibrium calculations, grown out of my doctoral research in gas hydrate thermodynamics. Built from first principles with strict separation between numerical solvers, schema validation, and CLI execution, it provides a modular foundation for reproducible thermodynamic modeling.\n\nRepository: HydratEx (v0.1 baseline)\nStack: Python (NumPy, SciPy, Numba, Pydantic, PyYAML, Typer, Rich, pytest, SQLite)\nI/O & Outputs: Unit-aware inputs with structured CSV/JSON and tabular/plot outputs\nPerformance: Langmuir constant caching accelerates multiphase runs, alongside cold/hot CLI caching benchmarks"
+  },
+  {
+    "objectID": "hydratex.html#current-capabilities",
+    "href": "hydratex.html#current-capabilities",
+    "title": "Harshal J. Dongre",
+    "section": "Current Capabilities",
+    "text": "Current Capabilities\nThe active release implements pure-guest van der Waals and Platteeuw (vdW–P) statistical thermodynamic equilibrium calculations via CLI (sim and sweep workflows):\n\nPluggable Thermodynamic Models: Supports swapping equations of state (e.g., Peng–Robinson, Patel–Teja), liquid activity models (e.g., UNIQUAC, Ideal), and hydrate phase formulations from the command line without modifying solver internals.\nAccelerated Numerical Core: Combines vectorized SciPy/NumPy routines with Numba JIT compilation and cached sweeps to keep single-point evaluations and fine-step \\(P\\)–\\(T\\) sweeps fast.\nSchema-Validated Inputs: Enforces physical bounds and component constants at load time using Pydantic, PyYAML, and an in-memory SQLite store with zero disk I/O overhead.\nTesting & Verification: Includes a pytest unit and regression test suite for verifying solver convergence and thermodynamic consistency during development and updates."
+  },
+  {
+    "objectID": "hydratex.html#cli-workflows-benchmarks",
+    "href": "hydratex.html#cli-workflows-benchmarks",
+    "title": "Harshal J. Dongre",
+    "section": "CLI Workflows & Benchmarks",
+    "text": "CLI Workflows & Benchmarks\n\nSingle-Point Equilibrium (sim)\nEvaluates phase equilibrium for a specified guest, operating condition, and model combination with explicit runtime reporting.\nhydratex sim CH4 --temp 278.15 --eos PT --acm UNIQUAC --save_files\n\n\n\n\n\n\n\n\nCLI output from HydratEx single point simulation.\n\n\n\n\n\nParameter Sweep (sweep)\nComputes equilibrium loci across a temperature range in a single cached batch run.\nhydratex sweep CH4 --low 275 --high 280 --step 0.01\n\n\n\n\n\n\n\n\nCLI output from HydratEx sweep simulation\n\n\n\n\n\nPerformance & Caching\nBenchmarked on CH4 (275–280 K, step 0.01, 600 points) with PT and UNIQUAC.\n\nHydratEx CLI execution timings across single-point and parameter sweep runs.\n\n\n\n\n\n\n\n\nWorkflow\nCache Mode\nElapsed Time\nNotes\n\n\n\n\nSingle-point (sim)\nCold run\n119.16 ms\nIncludes startup and initial compilation/setup\n\n\nSingle-point (sim)\nHot run\n70.23 ms\nRepeat single-point evaluation after warmup\n\n\nSweep (sweep, 600 pts)\nCold run\n1815.72 ms\nClean 600-point sweep before cache warmup\n\n\nSweep (sweep, 600 pts)\nHot (cache enabled)\n1,653.66 ms\nRepeat 600-point sweep with caching active\n\n\nSweep (sweep, 600 pts)\nCache disabled\n3002.75 ms\n600-point sweep run without cache reuse"
+  },
+  {
+    "objectID": "hydratex.html#development-roadmap",
+    "href": "hydratex.html#development-roadmap",
+    "title": "Harshal J. Dongre",
+    "section": "Development Roadmap",
+    "text": "Development Roadmap\nHydratEx is intentionally scoped around a verified van der Waals–Platteeuw (vdW–P) core today, with doctoral research models staged as modular extensions:\n\nElectrolyte & Brine Systems: Pitzer/UNIQUAC salt-exclusion and interfacial stress corrections for multi-salt aqueous phases.\nMixed-Guest & Structural Transitions: Multi-guest occupancy solvers covering sI, sII, and sH hydrate phase boundaries.\nDeparameterized & NCI Formulations: Crystallographic lattice-interaction estimators and quantum-informed noncovalent descriptors to reduce reliance on empirical Kihara parameters.\nCoupled Thermo-Kinetics: Transient formation and dissociation modules incorporating porous-media and surface-renewal kinetics."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Harshal Dongre",
+    "section": "",
+    "text": "I build first-principles thermodynamic models, multiscale molecular simulations, and modular scientific software for process and energy R&D. My work bridges electronic structure, molecular dynamics, and macroscopic phase/kinetic modeling to replace heavy empirical parameter fitting with physically grounded frameworks."
+  },
+  {
+    "objectID": "index.html#core-pillars",
+    "href": "index.html#core-pillars",
+    "title": "Harshal Dongre",
+    "section": "Core Pillars",
+    "text": "Core Pillars\n\nFirst-Principles Thermodynamics & Kinetics\nFormulated deparameterized crystallographic and noncovalent-interaction phase models alongside coupled porous-media kinetic frameworks, validated across 500+ experimental equilibrium points (less than 5% average deviation) and 9,000+ minutes of kinetic data.\n\n\nMolecular & Electronic Scale Simulation\nBuilt classical MD and periodic/molecular DFT workflows from scratch on Linux HPC clusters to resolve nucleation, structural transitions, interfacial transport, and electrolyte inhibition.\n\n\nReproducible Scientific Software\nDeveloping HydratEx, an open-source, modular Python CLI engine translating statistical-mechanical phase equilibrium routines into clean, schema-validated, low-latency software."
+  },
+  {
+    "objectID": "index.html#explore",
+    "href": "index.html#explore",
+    "title": "Harshal Dongre",
+    "section": "Explore",
+    "text": "Explore\n\nResearch — Multiscale modeling methodologies, physical formulations, and validation benchmarks.\nHydratEx — Software architecture, CLI workflows, execution benchmarks, and development roadmap.\nPublications — Peer-reviewed studies grouped across thermodynamics, thermo-kinetics, and molecular dynamics.\nResume — Concise academic, computational, and teaching record."
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Harshal J. Dongre",
+    "section": "",
+    "text": "I investigate complex multiphase systems—focusing on phase stability, thermodynamic and transport properties, and improved mathematical characterization across time and length scales. By linking quantum-chemical electronic structure, classical molecular dynamics, statistical and classical thermodynamics, and macroscopic transport-kinetic modeling, I build multiscale frameworks that replace fragile empirical approaches with more accurate, physically grounded methods.\nflowchart LR\nsubgraph Focus[\" \"]\n    A[\"Thermodynamic Data&lt;br/&gt;(Equilibrium + Driving Force)\"] --&gt; B[\"Kinetics&lt;br/&gt;(Growth + Decomposition)\"]\nend\nB --&gt; C[\"Expansion in Time & Space\"]\nC --&gt; D[\"Bulk Behavior\"]\n\n\n\n Macroscopic scaling chain linking equilibrium driving forces and reaction/phase kinetics across time and space to bulk behavior."
+  },
+  {
+    "objectID": "research.html#gas-hydrates-modeling-from-empirical-coupling-to-physics-grounded-predictions",
+    "href": "research.html#gas-hydrates-modeling-from-empirical-coupling-to-physics-grounded-predictions",
+    "title": "Harshal J. Dongre",
+    "section": "Gas Hydrates Modeling: From Empirical Coupling to Physics-Grounded Predictions",
+    "text": "Gas Hydrates Modeling: From Empirical Coupling to Physics-Grounded Predictions\n\nThe Bottleneck: Fragile Empirical Bridges\n\n\nGas hydrates exhibit strong thermodynamic–kinetic coupling, making them a prime example of multi-scale modeling in practice. While statistically grounded (van der Waals, Platteeuw), conventional models rely on empirical intermolecular potentials tuned to narrow experimental datasets. These parameters act as fragile “bridges” rather than fundamental descriptors, limiting generalizability, transferability and predictive robustness.\n\n\n\n\n\n\nEmpirical tuning bridges lock parameters to chosen classical phase models, causing wider deviations outside narrow fitted windows. Reference data from [1]*\n\n\n\n\n\n\nWhy It Fails: Parameter-Model Entanglement\nFitting pair potentials to experimental data introduces several systemic issues:\n\n\n\n\n\n\n\nIssue\nConsequence\n\n\n\n\nPoor transferability\nParameters fail outside training conditions or compositions\n\n\nNarrow validity ranges\nExtrapolation yields divergent results across EoS implementations\n\n\nOverfitting & reduced sensitivity\nForced data matching compromises parameter independence\n\n\nConvergence failures\nMultiphase boundaries and structural transitions often break numerically\n\n\n\n\n\n\nDivergent \\(\\text{CH}_4\\)–\\(\\text{H}_2\\text{O}\\) potentials across studies reflect classical model and fitting choices rather than a single physical interaction between two fixed molecules.\n\n\nAs component complexity increases, these issues compound, making traditional tightly-coupled models unreliable for broad engineering or research applications.\n\n\nThe Shift: Descriptor-Driven Upward Scaling\n\n\nShift from data-driven parameter fitting to physics-informed, descriptor-based modeling:\n\nTreat molecular descriptors and DFT-derived interaction parameters as ground truth\nLeverage statistical thermodynamics to predict stability, not enforce experimental data coupling\nIncorporate guest/host/inhibitor effects via non-covalent interaction modeling\nAnchor predictions in robust theoretical assumptions rather than empirical regression\n\n\n\n\n\n\n\nUpward descriptor-driven scaling expands predictive range and system flexibility without retrofitting empirical bridges. (Results adapted from doctoral research)\n\n\n\n\n\n\nTraditional vs. Physics-Grounded Framework\n\n\n\n\n\n\n\nTraditional Approach\nProposed Framework\n\n\n\n\nTightly coupled to narrow datasets\nImproved transferability across compositions & conditions\n\n\nNarrow predictive range\nWide-range accuracy, validated against MC, Raman, ab-initio\n\n\nHigh overfitting & low sensitivity\nImproved parameter independence & numerical stability\n\n\nConvergence issues in multiphase systems\nFaster, more reliable convergence via physics-consistent priors\n\n\n\n\n\nIndependent Validation Benchmarks\n\n\nThe proposed framework bypasses empirical data fitting by grounding predictions in molecular descriptors and transferable interaction parameters. Results demonstrate:\n\nConsistent agreement with Monte Carlo simulations across cage occupancy metrics\nAlignment with Raman spectroscopy and wide-scale global fitting benchmarks\nRobust phase stability predictions across multiphase, multicomponent systems\n\n\n\n\n\n\n\nDFT-grounded descriptors and statistical occupancy align with experimental Raman and Monte Carlo benchmarks without heavy bulk tuning. (Results adapted from doctoral research)"
+  },
+  {
+    "objectID": "research.html#periodic-electronic-structure-exploratory",
+    "href": "research.html#periodic-electronic-structure-exploratory",
+    "title": "Harshal J. Dongre",
+    "section": "Periodic Electronic Structure (Exploratory)",
+    "text": "Periodic Electronic Structure (Exploratory)\nBeyond multiphase hydrate and kinetic modeling, I bring hands-on experience in periodic DFT calculations using Quantum ESPRESSO on Linux—analyzing band structures and density of states for Ge, Zr, and Ge–Zr co-doped \\(\\text{Fe}_2\\text{O}_3\\) to evaluate electronic and charge-transfer effects for \\(\\text{H}_2\\) production.\n\n\n\nSpin-polarized electronic band structure and spin-up / spin-down density of states (DOS) for \\(\\text{Fe}_2\\text{O}_3\\) from exploratory periodic DFT calculations (Quantum ESPRESSO), showing band-gap and spin-channel electronic structure near the Fermi level."
+  },
+  {
+    "objectID": "research.html#doctoral-dissertation",
+    "href": "research.html#doctoral-dissertation",
+    "title": "Harshal J. Dongre",
+    "section": "Doctoral Dissertation",
+    "text": "Doctoral Dissertation\nTitle: De-escalating Parametric Structure of Gas Hydrate Phase Equilibrium\nInstitution: Department of Chemical Engineering, Indian Institute of Technology - Kharagpur (2024)\nOutput: 10+ peer-reviewed publications.\nReferences\n\nDehaghani, A. H. S., & Badizad, M. H. (2016). Thermodynamic modeling of gas hydrate formation in presence of thermodynamic inhibitors with a new association equation of state. Fluid Phase Equilibria, 427, 328-339."
+  },
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Harshal Dongre",
+    "section": "",
+    "text": "Amravati, Maharashtra, India (Open to Relocation & Remote R&D) · Email · GitHub · Google Scholar · LinkedIn"
+  },
+  {
+    "objectID": "resume.html#summary",
+    "href": "resume.html#summary",
+    "title": "Harshal Dongre",
+    "section": "Summary",
+    "text": "Summary\nComputational Chemical Engineer (Ph.D., IIT Kharagpur) building physics-based thermodynamic, kinetic, and molecular models alongside fast scientific Python software (HydratEx) for R&D. Doctoral and research work spans 500+ equilibrium points (&lt;5% average deviation), 9,000+ minutes of kinetic data, and 10+ peer-reviewed publications across AIChE Journal, IECR, Crystal Growth & Design, Scientific Reports, and J. Phys. Chem. A."
+  },
+  {
+    "objectID": "resume.html#technical-skills",
+    "href": "resume.html#technical-skills",
+    "title": "Harshal Dongre",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\nThermodynamics & Kinetics: Multiphase equilibria (VLE/SLE, clathrate hydrates), equations of state, activity models, statistical mechanics (vdW–P), electrolyte effects, porous-media & surface-renewal kinetics, nonlinear & hybrid optimization (PSO–simplex, GA).\nFlowsheet & Molecular Modeling: Aspen Plus property/flowsheet cross-validation and oil & gas flow assurance; classical MD (GROMACS), periodic DFT (Quantum ESPRESSO), molecular quantum chemistry (ORCA, GAMESS), topological wave-function analysis (QTAIM, Multiwfn, Critic2).\nScientific Software & Tooling: Python (NumPy, SciPy, Pandas, Numba, Pydantic, PyYAML, Typer, Rich, Plotext, Streamlit, pytest), MATLAB, SQL/SQLite, Bash/Linux CLI, Git/GitHub, Quarto."
+  },
+  {
+    "objectID": "resume.html#featured-software",
+    "href": "resume.html#featured-software",
+    "title": "Harshal Dongre",
+    "section": "Featured Software",
+    "text": "Featured Software\n\nHydratEx — Modular CLI Thermodynamic Simulation Engine\nLead Developer | 2026 – Present | GitHub\n\nSolvers & Sweep Performance: Built a modular CLI engine for pure-guest vdW–P hydrate calculations with pluggable EoS (Peng-Robinson, Patel-Teja), activity models (UNIQUAC, Ideal), and hydrate phases using Numba and SciPy, running ~65 ms end-to-end for a single point and ~1,650 ms across a 600-point sweep.\nValidation & In-Memory Lookup: Enforced input schemas with Pydantic and PyYAML, eliminated disk I/O during component/bounds lookup via an in-memory SQLite store, and verified numerical behavior with pytest, with electrolyte, deparameterized/NCI, and kinetic modules scoped as future extensions."
+  },
+  {
+    "objectID": "resume.html#experience",
+    "href": "resume.html#experience",
+    "title": "Harshal Dongre",
+    "section": "Experience",
+    "text": "Experience\n\nAd-Hoc Assistant Professor, Department of Chemical Engineering\nVNIT Nagpur | Jul 2025 – May 2026\n\nUndergraduate Teaching & Labs: Taught Mass Transfer (lectures and labs), Process Modeling & Simulation, Chemical Process Technology, and Industrial Waste Treatment.\nNumerical & Error Workflows: Built object-oriented Python numerical solvers, root-finding routines, and structured error/uncertainty analysis into coursework and final-year engineering projects.\n\n\n\nPh.D. Researcher & Teaching Assistant, Department of Chemical Engineering\nIIT Kharagpur | Jul 2016 – Dec 2024\n\nParameter Reduction & Convergence: Formulated multiphase equilibrium and deparameterized/NCI-informed clathrate models across pure, mixed-guest, and electrolyte systems—cutting 6–8 empirical parameters via symmetry constraints and achieving 100% convergence across 75+ edge-case regimes against experimental and Aspen Plus data, including regimes where CSMGem failed to converge.\nCoupled Thermo-Kinetics: Modeled transient hydrate formation and dissociation in MATLAB across porous media, particle/pore irregularity, surface renewal, and GA-fitted kinetics.\nFrom-Scratch HPC, MD & Electronic Structure: Built Linux HPC workflows from scratch for GROMACS molecular dynamics, DFT, and QTAIM analyses covering hydrate growth, \\(\\text{CH}_4\\)–\\(\\text{CO}_2\\) exchange, and intermolecular interactions."
+  },
+  {
+    "objectID": "resume.html#selected-presentation",
+    "href": "resume.html#selected-presentation",
+    "title": "Harshal Dongre",
+    "section": "Selected Presentation",
+    "text": "Selected Presentation\n\nPhase Equilibrium Prediction for Gas Hydrate: Comparing Equation of State Models. 2019 AIChE Annual Meeting, Orlando, FL."
+  },
+  {
+    "objectID": "resume.html#education",
+    "href": "resume.html#education",
+    "title": "Harshal Dongre",
+    "section": "Education",
+    "text": "Education\n\nPh.D. in Chemical Engineering — Indian Institute of Technology (IIT) Kharagpur, Dec 2024\nM.Tech. in Chemical Engineering — Birla Institute of Technology and Science, Pilani Campus, 2016\nB.Tech. in Chemical Engineering — Pune University, 2014"
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Harshal J. Dongre",
+    "section": "",
+    "text": "Industrial & Engineering Chemistry Research, 62(51), 22081-22092. DOI\nIntroduces a crystallographic theory approach to estimate guest–guest and guest–host lattice contributions stochastically without heavy empirical parameter fitting.\n\nChallenge: Six decades of parameter-heavy clathrate phase models and ad-hoc parameter reduction yield non-unique parameter sets and narrow transferability.\nContribution: Establishes a deparameterized hydrate phase formulation grounded in crystallographic lattice interactions across single/mixed guests and pure/saline water.\nOutcome: Validated across 48 systems spanning sI and sII hydrates, pure to multi-salt brines, and single to multiple guests.\n\n\n\n\nAIChE Journal, 68(6), e17670. DOI\nCombines B3LYP/6-31G(d) noncovalent interaction analysis (reduced density gradient) and spherical harmonics shape descriptors to model sI/sII structural transitions in mixed-guest hydrates.\n\nChallenge: Hydrogen bonding, dispersion, van der Waals, and steric effects governing nonstoichiometric mixed-guest structural transitions are poorly captured in standard phase models.\nContribution: Pairs Kihara spherical cell van der Waals terms and ab initio hydrogen-bond terms with guest ionization potential and polarizability for dispersion.\nOutcome: Outperforms existing models (including state equations, ab initio approaches, and CSMGem) across 26 mixed-guest hydrate systems.\n\n\n\n\nIndustrial & Engineering Chemistry Research, 62(31), 12365-12380. DOI\nAnalyzes pure and mixed-guest hydrate lattices with salts at the B3LYP-D3+def2-SVPD level to map how guests and ions govern noncovalent stability.\n\nChallenge: Predicting hydrate equilibrium pressures in electrolyte systems requires separating how guests and salts alter intermolecular forces in the lattice.\nContribution: Links guest effects (steric and hydrogen bonding) and salt effects (van der Waals and dispersion) to molecular properties in a unified hydrate phase model.\nOutcome: Improves phase-equilibrium predictions over existing methods across 30 pure/mixed-guest and single/multi-salt systems.\n\n\n\n\nThe Journal of Chemical Thermodynamics, 150, 106182. DOI\nModels three-phase hydrate equilibrium in electrolyte solutions by combining UNIQUAC and Pitzer liquid activity models, a Patel–Teja vapor model, and a Klauda–Sandler hydrate model with stress and surface-energy corrections.\n\nChallenge: Existing statistical thermodynamic models under-represent lattice distortion and interfacial instability caused by salt exclusion in electrolyte systems.\nContribution: Formulates salt-exclusion film instability using Poirier crystal creep stress and a modified Tolman surface-energy term, fitted via a hybrid PSO–simplex routine.\nOutcome: Improves three-phase equilibrium accuracy (lower AARD) over conventional hydrate models in the presence of salts.\n\n\n\n\nScientific Reports, 12(1), 16688. DOI\nEvaluates refrigerants (R13, R14, R22, R23, R125, R134a, and R152a) via a van der Waals and Platteeuw model for hydrate-based load management and desalination.\n\nChallenge: Scattered experimental datasets and proof-of-concept thermodynamic comparisons make selecting practical refrigerant hydrate formers difficult.\nContribution: Benchmarks phase equilibrium across pure water and \\(\\text{NaCl}\\), \\(\\text{KCl}\\), \\(\\text{CaCl}_2\\), and \\(\\text{MgCl}_2\\) brines alongside vapor pressure, compressibility, and dissociation enthalpy.\nOutcome: Achieves mean %AARDs of 1.75% (pure water) and 2.68% (salts), identifying R152a as a strong candidate at 281 K / 0 wt% and 284 K / 3.5 wt%."
+  },
+  {
+    "objectID": "publications.html#phase-equilibria-quantum-informed-thermodynamics",
+    "href": "publications.html#phase-equilibria-quantum-informed-thermodynamics",
+    "title": "Harshal J. Dongre",
+    "section": "",
+    "text": "Industrial & Engineering Chemistry Research, 62(51), 22081-22092. DOI\nIntroduces a crystallographic theory approach to estimate guest–guest and guest–host lattice contributions stochastically without heavy empirical parameter fitting.\n\nChallenge: Six decades of parameter-heavy clathrate phase models and ad-hoc parameter reduction yield non-unique parameter sets and narrow transferability.\nContribution: Establishes a deparameterized hydrate phase formulation grounded in crystallographic lattice interactions across single/mixed guests and pure/saline water.\nOutcome: Validated across 48 systems spanning sI and sII hydrates, pure to multi-salt brines, and single to multiple guests.\n\n\n\n\nAIChE Journal, 68(6), e17670. DOI\nCombines B3LYP/6-31G(d) noncovalent interaction analysis (reduced density gradient) and spherical harmonics shape descriptors to model sI/sII structural transitions in mixed-guest hydrates.\n\nChallenge: Hydrogen bonding, dispersion, van der Waals, and steric effects governing nonstoichiometric mixed-guest structural transitions are poorly captured in standard phase models.\nContribution: Pairs Kihara spherical cell van der Waals terms and ab initio hydrogen-bond terms with guest ionization potential and polarizability for dispersion.\nOutcome: Outperforms existing models (including state equations, ab initio approaches, and CSMGem) across 26 mixed-guest hydrate systems.\n\n\n\n\nIndustrial & Engineering Chemistry Research, 62(31), 12365-12380. DOI\nAnalyzes pure and mixed-guest hydrate lattices with salts at the B3LYP-D3+def2-SVPD level to map how guests and ions govern noncovalent stability.\n\nChallenge: Predicting hydrate equilibrium pressures in electrolyte systems requires separating how guests and salts alter intermolecular forces in the lattice.\nContribution: Links guest effects (steric and hydrogen bonding) and salt effects (van der Waals and dispersion) to molecular properties in a unified hydrate phase model.\nOutcome: Improves phase-equilibrium predictions over existing methods across 30 pure/mixed-guest and single/multi-salt systems.\n\n\n\n\nThe Journal of Chemical Thermodynamics, 150, 106182. DOI\nModels three-phase hydrate equilibrium in electrolyte solutions by combining UNIQUAC and Pitzer liquid activity models, a Patel–Teja vapor model, and a Klauda–Sandler hydrate model with stress and surface-energy corrections.\n\nChallenge: Existing statistical thermodynamic models under-represent lattice distortion and interfacial instability caused by salt exclusion in electrolyte systems.\nContribution: Formulates salt-exclusion film instability using Poirier crystal creep stress and a modified Tolman surface-energy term, fitted via a hybrid PSO–simplex routine.\nOutcome: Improves three-phase equilibrium accuracy (lower AARD) over conventional hydrate models in the presence of salts.\n\n\n\n\nScientific Reports, 12(1), 16688. DOI\nEvaluates refrigerants (R13, R14, R22, R23, R125, R134a, and R152a) via a van der Waals and Platteeuw model for hydrate-based load management and desalination.\n\nChallenge: Scattered experimental datasets and proof-of-concept thermodynamic comparisons make selecting practical refrigerant hydrate formers difficult.\nContribution: Benchmarks phase equilibrium across pure water and \\(\\text{NaCl}\\), \\(\\text{KCl}\\), \\(\\text{CaCl}_2\\), and \\(\\text{MgCl}_2\\) brines alongside vapor pressure, compressibility, and dissociation enthalpy.\nOutcome: Achieves mean %AARDs of 1.75% (pure water) and 2.68% (salts), identifying R152a as a strong candidate at 281 K / 0 wt% and 284 K / 3.5 wt%."
+  },
+  {
+    "objectID": "publications.html#coupled-thermo-kinetic-modeling",
+    "href": "publications.html#coupled-thermo-kinetic-modeling",
+    "title": "Harshal J. Dongre",
+    "section": "Coupled Thermo-Kinetic Modeling",
+    "text": "Coupled Thermo-Kinetic Modeling\n\nGas Hydrate Dynamics with Parameter-Free Clathrate Phase Description: Validation for Hydrate Formation and Dissociation\nThe Journal of Physical Chemistry A, 128(37), 7966-7981. DOI\nCouples a parameter-free clathrate phase equilibrium model with a formation and dissociation kinetic framework for geological and process conditions.\n\nChallenge: Highly parametric hydrate phase descriptions limit kinetic transferability across varying pore sizes, particle geometries, surface renewal, and salinity.\nContribution: Incorporates nanometer-pore effects, irregular particle/pore distributions, surface renewal, and nth-order phase kinetics optimized via genetic algorithms.\nOutcome: Lowers AARD across formation and dissociation datasets spanning pure water, saltwater, and porous media compared to prior hydrate models."
+  },
+  {
+    "objectID": "publications.html#molecular-dynamics-crystallography",
+    "href": "publications.html#molecular-dynamics-crystallography",
+    "title": "Harshal J. Dongre",
+    "section": "Molecular Dynamics & Crystallography",
+    "text": "Molecular Dynamics & Crystallography\n\nCarbon Dioxide Hydrate Growth Dynamics and Crystallography in Pure and Saline Water\nCrystal Growth & Design, 20(11), 7129-7140. DOI\nUses molecular dynamics simulations across \\(\\text{CO}_2/\\text{H}_2\\text{O}\\) ratios (1:5 to 1:18) and \\(\\text{NaCl}\\) concentrations (0.0–18.0 wt%) to track \\(\\text{CO}_2\\) hydrate growth and cage evolution via \\(F_{4\\phi}\\) and radial distribution functions.\n\nChallenge: Connecting gas-to-water stoichiometry and salinity to cage formation (\\(5^{12}\\), \\(5^{12}6^2\\), \\(5^{12}6^4\\)) and growth rates for \\(\\text{CO}_2\\) capture, storage, and transport.\nContribution: Maps structural selectivity (pure sI), phase separation vs. incomplete conversion regimes, and first-coordination-shell water changes across salinity levels.\nOutcome: Identifies 1:7 \\(\\text{CO}_2/\\text{H}_2\\text{O}\\) as optimal for ordered growth and shows higher salinity (7.0–18.0 wt%) inhibits growth by lowering aqueous \\(\\text{CO}_2\\) solubility.\n\n\n\nMicroscopic Molecular Insights into Hydrate Formation and Growth in Pure and Saline Water Environments\nThe Journal of Physical Chemistry A, 124(21), 4241-4252. DOI\nExamines methane hydrate nucleation and growth across \\(\\text{CH}_4/\\text{H}_2\\text{O}\\) ratios (1:5 to 1:18) and \\(\\text{NaCl}\\) levels (0–5 wt%) at 50 MPa and 260 K using cage counts and \\(F_{4\\phi}\\).\n\nChallenge: Spectroscopic and bulk studies leave molecular-level structural shifts and salinity effects during \\(\\text{CH}_4\\) hydrate growth under-resolved.\nContribution: Tracks small (\\(5^{12}\\)) and large (\\(5^{12}6^2\\), \\(5^{12}6^4\\)) cage evolution across composition and salinity regimes.\nOutcome: Finds 1:6 optimal in pure water, shows minor differences between pure water and 0.8–1.5 wt% \\(\\text{NaCl}\\) at 1:12, and observes sI/sII coexistence where lower \\(\\text{CH}_4\\) favors sII.\n\n\n\nMicrosecond Molecular Dynamics of Methane–Carbon Dioxide Swapping in Pure and Saline Water Environment\nScientific Reports, 12(1), 2634. DOI\nRuns microsecond molecular dynamics to compare direct \\(\\text{CH}_4\\) displacement against dissociation–reformation across three \\(\\text{CO}_2\\) replacement modes with and without free water and salt ions.\n\nChallenge: Field and lab \\(\\text{CH}_4\\)–\\(\\text{CO}_2\\) exchange data lack direct microsecond-scale mechanistic clarity across water-lean, water-present, and saline conditions.\nContribution: Contrasts pure displacement, mixed-hydrate shell growth on seed crystals, and salt-assisted destabilization/reformation pathways.\nOutcome: Shows pure \\(\\text{CO}_2\\) swaps efficiently despite slow kinetics without free water, forms mixed layers with free water, and gains destabilization assistance from salt ions in brine."
+  },
+  {
+    "objectID": "publications.html#conference-presentations",
+    "href": "publications.html#conference-presentations",
+    "title": "Harshal J. Dongre",
+    "section": "Conference Presentations",
+    "text": "Conference Presentations\n\nDongre, H. J., & Jana, A. K. (2019, November). Phase Equilibrium Prediction for Gas Hydrate: Comparing Equation of State Models. 2019 AIChE Annual Meeting, Orlando, FL."
+  }
+]

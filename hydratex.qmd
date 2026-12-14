@@ -1,0 +1,70 @@
+---
+toc-title: "HydratEx"
+---
+
+## About
+
+**HydratEx** is an open-source Python command-line simulation engine for gas hydrate phase-equilibrium calculations, grown out of my doctoral research in gas hydrate thermodynamics. Built from first principles with strict separation between numerical solvers, schema validation, and CLI execution, it provides a modular foundation for reproducible thermodynamic modeling.
+
+- **Repository:** HydratEx (`v0.1` baseline)
+- **Stack:** Python (`NumPy`, `SciPy`, `Numba`, `Pydantic`, `PyYAML`, `Typer`, `Rich`, `pytest`, `SQLite`)
+- **I/O & Outputs:** Unit-aware inputs with structured CSV/JSON and tabular/plot outputs
+- **Performance:** Langmuir constant caching accelerates multiphase runs, alongside cold/hot CLI caching benchmarks
+
+## Current Capabilities
+
+The active release implements pure-guest **van der Waals and Platteeuw (vdW–P)** statistical thermodynamic equilibrium calculations via CLI (`sim` and `sweep` workflows):
+
+* **Pluggable Thermodynamic Models:** Supports swapping equations of state (e.g., Peng–Robinson, Patel–Teja), liquid activity models (e.g., UNIQUAC, Ideal), and hydrate phase formulations from the command line without modifying solver internals.
+* **Accelerated Numerical Core:** Combines vectorized `SciPy`/`NumPy` routines with `Numba` JIT compilation and cached sweeps to keep single-point evaluations and fine-step $P$–$T$ sweeps fast.
+* **Schema-Validated Inputs:** Enforces physical bounds and component constants at load time using `Pydantic`, `PyYAML`, and an in-memory `SQLite` store with zero disk I/O overhead.
+* **Testing & Verification:** Includes a `pytest` unit and regression test suite for verifying solver convergence and thermodynamic consistency during development and updates.
+
+
+## CLI Workflows & Benchmarks
+
+### Single-Point Equilibrium (`sim`)
+
+Evaluates phase equilibrium for a specified guest, operating condition, and model combination with explicit runtime reporting.
+
+```bash
+hydratex sim CH4 --temp 278.15 --eos PT --acm UNIQUAC --save_files
+```
+::: {.text-center}
+![CLI output from HydratEx single point simulation.](assets/hydratex_sim.png){width="50%" fig-align="center"}
+:::
+
+### Parameter Sweep (sweep)
+
+Computes equilibrium loci across a temperature range in a single cached batch run.
+
+```bash
+hydratex sweep CH4 --low 275 --high 280 --step 0.01
+```
+
+::: {.text-center}
+![CLI output from HydratEx sweep simulation](assets/hydratex_sweep.png){width="60%" fig-align="center"}
+:::
+
+### Performance & Caching
+
+Benchmarked on `CH4` (`275–280 K`, step `0.01`, `600 points`) with `PT` and `UNIQUAC`.
+
+| Workflow | Cache Mode | Elapsed Time | Notes |
+| :--- | :--- | ---: | :--- |
+| Single-point (`sim`) | Cold run | `119.16 ms` | Includes startup and initial compilation/setup |
+| Single-point (`sim`) | Hot run | `70.23 ms` | Repeat single-point evaluation after warmup |
+| Sweep (`sweep`, 600 pts) | Cold run | `1815.72 ms` | Clean 600-point sweep before cache warmup |
+| Sweep (`sweep`, 600 pts) | Hot (cache enabled) | `1,653.66 ms` | Repeat 600-point sweep with caching active |
+| Sweep (`sweep`, 600 pts) | Cache disabled | `3002.75 ms` | 600-point sweep run without cache reuse |
+
+: HydratEx CLI execution timings across single-point and parameter sweep runs.
+
+## Development Roadmap
+
+HydratEx is intentionally scoped around a verified van der Waals–Platteeuw (`vdW–P`) core today, with doctoral research models staged as modular extensions:
+
+- **Electrolyte & Brine Systems:** Pitzer/UNIQUAC salt-exclusion and interfacial stress corrections for multi-salt aqueous phases.
+- **Mixed-Guest & Structural Transitions:** Multi-guest occupancy solvers covering `sI`, `sII`, and `sH` hydrate phase boundaries.
+- **Deparameterized & NCI Formulations:** Crystallographic lattice-interaction estimators and quantum-informed noncovalent descriptors to reduce reliance on empirical Kihara parameters.
+- **Coupled Thermo-Kinetics:** Transient formation and dissociation modules incorporating porous-media and surface-renewal kinetics.

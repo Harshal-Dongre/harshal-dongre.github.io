@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.8.24">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>research – Harshal J. Dongre</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dc55a5b9e770e841cd82e46aadbfb9b0.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-5b4ad623e5705c0698d39aec6f10cf02.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+<meta name="mermaid-theme" content="neutral">
+<script src="site_libs/quarto-diagram/mermaid.min.js"></script>
+<script src="site_libs/quarto-diagram/mermaid-init.js"></script>
+<link href="site_libs/quarto-diagram/mermaid.css" rel="stylesheet">
+
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-fixed quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="./index.html" class="navbar-brand navbar-brand-logo">
+    </a>
+    <a class="navbar-brand" href="./index.html">
+    <span class="navbar-title">Harshal J. Dongre</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link active" href="./research.html" aria-current="page"> 
+<span class="menu-text">Research</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./hydratex.html"> 
+<span class="menu-text">HydratEx</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./publications.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./resume.html"> 
+<span class="menu-text">Resume</span></a>
+  </li>  
+</ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://github.com/Harshal-Dongre"> <i class="bi bi-github" role="img" aria-label="GitHub">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://scholar.google.com/citations?user=u4tvaU4AAAAJ&amp;hl=en"> <i class="bi bi-mortarboard-fill" role="img" aria-label="Google Scholar">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="http://www.linkedin.com/in/harshal-dongre"> <i class="bi bi-linkedin" role="img" aria-label="LinkedIn">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="mailto:harshal25dongre@gmail.com"> <i class="bi bi-envelope" role="img" aria-label="Email">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#gas-hydrates-modeling-from-empirical-coupling-to-physics-grounded-predictions" id="toc-gas-hydrates-modeling-from-empirical-coupling-to-physics-grounded-predictions" class="nav-link active" data-scroll-target="#gas-hydrates-modeling-from-empirical-coupling-to-physics-grounded-predictions">Gas Hydrates Modeling: From Empirical Coupling to Physics-Grounded Predictions</a>
+  <ul class="collapse">
+  <li><a href="#the-bottleneck-fragile-empirical-bridges" id="toc-the-bottleneck-fragile-empirical-bridges" class="nav-link" data-scroll-target="#the-bottleneck-fragile-empirical-bridges">The Bottleneck: Fragile Empirical Bridges</a></li>
+  <li><a href="#why-it-fails-parameter-model-entanglement" id="toc-why-it-fails-parameter-model-entanglement" class="nav-link" data-scroll-target="#why-it-fails-parameter-model-entanglement">Why It Fails: Parameter-Model Entanglement</a></li>
+  <li><a href="#the-shift-descriptor-driven-upward-scaling" id="toc-the-shift-descriptor-driven-upward-scaling" class="nav-link" data-scroll-target="#the-shift-descriptor-driven-upward-scaling">The Shift: Descriptor-Driven Upward Scaling</a></li>
+  <li><a href="#traditional-vs.-physics-grounded-framework" id="toc-traditional-vs.-physics-grounded-framework" class="nav-link" data-scroll-target="#traditional-vs.-physics-grounded-framework">Traditional vs.&nbsp;Physics-Grounded Framework</a></li>
+  <li><a href="#independent-validation-benchmarks" id="toc-independent-validation-benchmarks" class="nav-link" data-scroll-target="#independent-validation-benchmarks">Independent Validation Benchmarks</a></li>
+  </ul></li>
+  <li><a href="#periodic-electronic-structure-exploratory" id="toc-periodic-electronic-structure-exploratory" class="nav-link" data-scroll-target="#periodic-electronic-structure-exploratory">Periodic Electronic Structure (Exploratory)</a></li>
+  <li><a href="#doctoral-dissertation" id="toc-doctoral-dissertation" class="nav-link" data-scroll-target="#doctoral-dissertation">Doctoral Dissertation</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content column-page-left" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"></header>
+
+
+
+
+<p>I investigate complex multiphase systems—focusing on phase stability, thermodynamic and transport properties, and improved mathematical characterization across time and length scales. By linking quantum-chemical electronic structure, classical molecular dynamics, statistical and classical thermodynamics, and macroscopic transport-kinetic modeling, I build multiscale frameworks that replace fragile empirical approaches with more accurate, physically grounded methods.</p>
+<div class="cell" data-layout-align="default">
+<div class="cell-output-display">
+<div>
+<p></p><figure class="figure"><p></p>
+<div>
+<pre class="mermaid mermaid-js">flowchart LR
+subgraph Focus[" "]
+    A["Thermodynamic Data&lt;br/&gt;(Equilibrium + Driving Force)"] --&gt; B["Kinetics&lt;br/&gt;(Growth + Decomposition)"]
+end
+B --&gt; C["Expansion in Time &amp; Space"]
+C --&gt; D["Bulk Behavior"]
+
+</pre>
+</div>
+<p></p><figcaption> Macroscopic scaling chain linking equilibrium driving forces and reaction/phase kinetics across time and space to bulk behavior.</figcaption> </figure><p></p>
+</div>
+</div>
+</div>
+<section id="gas-hydrates-modeling-from-empirical-coupling-to-physics-grounded-predictions" class="level2">
+<h2 class="anchored" data-anchor-id="gas-hydrates-modeling-from-empirical-coupling-to-physics-grounded-predictions">Gas Hydrates Modeling: From Empirical Coupling to Physics-Grounded Predictions</h2>
+<section id="the-bottleneck-fragile-empirical-bridges" class="level3">
+<h3 class="anchored" data-anchor-id="the-bottleneck-fragile-empirical-bridges">The Bottleneck: Fragile Empirical Bridges</h3>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p>Gas hydrates exhibit strong thermodynamic–kinetic coupling, making them a prime example of multi-scale modeling in practice. While statistically grounded (van der Waals, Platteeuw), conventional models rely on <strong>empirical intermolecular potentials</strong> tuned to narrow experimental datasets. These parameters act as fragile “bridges” rather than fundamental descriptors, limiting generalizability, transferability and predictive robustness.</p>
+</div><div class="column" style="width:5%;">
+
+</div><div class="column" style="width:45%;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="assets/traditional_approach.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Empirical tuning bridges lock parameters to chosen classical phase models, causing wider deviations outside narrow fitted windows. Reference data from [1]*"><img src="assets/traditional_approach.jpg" class="img-fluid figure-img" alt="Empirical tuning bridges lock parameters to chosen classical phase models, causing wider deviations outside narrow fitted windows. Reference data from [1]*"></a></p>
+<figcaption>Empirical tuning bridges lock parameters to chosen classical phase models, causing wider deviations outside narrow fitted windows. Reference data from [1]*</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="why-it-fails-parameter-model-entanglement" class="level3">
+<h3 class="anchored" data-anchor-id="why-it-fails-parameter-model-entanglement">Why It Fails: Parameter-Model Entanglement</h3>
+<p>Fitting pair potentials to experimental data introduces several systemic issues:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Issue</th>
+<th>Consequence</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Poor transferability</strong></td>
+<td>Parameters fail outside training conditions or compositions</td>
+</tr>
+<tr class="even">
+<td><strong>Narrow validity ranges</strong></td>
+<td>Extrapolation yields divergent results across EoS implementations</td>
+</tr>
+<tr class="odd">
+<td><strong>Overfitting &amp; reduced sensitivity</strong></td>
+<td>Forced data matching compromises parameter independence</td>
+</tr>
+<tr class="even">
+<td><strong>Convergence failures</strong></td>
+<td>Multiphase boundaries and structural transitions often break numerically</td>
+</tr>
+</tbody>
+</table>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="assets/traditional_limits.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Divergent \text{CH}_4–\text{H}_2\text{O} potentials across studies reflect classical model and fitting choices rather than a single physical interaction between two fixed molecules."><img src="assets/traditional_limits.jpg" class="img-fluid figure-img" alt="Divergent \text{CH}_4–\text{H}_2\text{O} potentials across studies reflect classical model and fitting choices rather than a single physical interaction between two fixed molecules."></a></p>
+<figcaption>Divergent <span class="math inline">\(\text{CH}_4\)</span>–<span class="math inline">\(\text{H}_2\text{O}\)</span> potentials across studies reflect classical model and fitting choices rather than a single physical interaction between two fixed molecules.</figcaption>
+</figure>
+</div>
+<p>As component complexity increases, these issues compound, making traditional tightly-coupled models unreliable for broad engineering or research applications.</p>
+</section>
+<section id="the-shift-descriptor-driven-upward-scaling" class="level3">
+<h3 class="anchored" data-anchor-id="the-shift-descriptor-driven-upward-scaling">The Shift: Descriptor-Driven Upward Scaling</h3>
+<div class="columns">
+<div class="column" style="width:40%;">
+<p>Shift from data-driven parameter fitting to physics-informed, descriptor-based modeling:</p>
+<ul>
+<li>Treat <strong>molecular descriptors</strong> and <strong>DFT-derived interaction parameters</strong> as ground truth</li>
+<li>Leverage statistical thermodynamics to <strong>predict stability</strong>, not enforce experimental data coupling</li>
+<li>Incorporate guest/host/inhibitor effects via <strong>non-covalent interaction modeling</strong></li>
+<li>Anchor predictions in robust theoretical assumptions rather than empirical regression</li>
+</ul>
+</div><div class="column" style="width:10%;">
+
+</div><div class="column" style="width:50%;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="assets/proposed_approach.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Upward descriptor-driven scaling expands predictive range and system flexibility without retrofitting empirical bridges. (Results adapted from doctoral research)"><img src="assets/proposed_approach.jpg" class="img-fluid figure-img" alt="Upward descriptor-driven scaling expands predictive range and system flexibility without retrofitting empirical bridges. (Results adapted from doctoral research)"></a></p>
+<figcaption>Upward descriptor-driven scaling expands predictive range and system flexibility without retrofitting empirical bridges. (Results adapted from doctoral research)</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+<section id="traditional-vs.-physics-grounded-framework" class="level3">
+<h3 class="anchored" data-anchor-id="traditional-vs.-physics-grounded-framework">Traditional vs.&nbsp;Physics-Grounded Framework</h3>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Traditional Approach</th>
+<th>Proposed Framework</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Tightly coupled to narrow datasets</td>
+<td>Improved transferability across compositions &amp; conditions</td>
+</tr>
+<tr class="even">
+<td>Narrow predictive range</td>
+<td>Wide-range accuracy, validated against MC, Raman, ab-initio</td>
+</tr>
+<tr class="odd">
+<td>High overfitting &amp; low sensitivity</td>
+<td>Improved parameter independence &amp; numerical stability</td>
+</tr>
+<tr class="even">
+<td>Convergence issues in multiphase systems</td>
+<td>Faster, more reliable convergence via physics-consistent priors</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="independent-validation-benchmarks" class="level3">
+<h3 class="anchored" data-anchor-id="independent-validation-benchmarks">Independent Validation Benchmarks</h3>
+<div class="columns">
+<div class="column" style="width:40%;">
+<p>The proposed framework bypasses empirical data fitting by grounding predictions in molecular descriptors and transferable interaction parameters. Results demonstrate:</p>
+<ul>
+<li>Consistent agreement with Monte Carlo simulations across cage occupancy metrics</li>
+<li>Alignment with Raman spectroscopy and wide-scale global fitting benchmarks</li>
+<li>Robust phase stability predictions across multiphase, multicomponent systems</li>
+</ul>
+</div><div class="column" style="width:10%;">
+
+</div><div class="column" style="width:50%;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="assets/Occupancy.jpg" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="DFT-grounded descriptors and statistical occupancy align with experimental Raman and Monte Carlo benchmarks without heavy bulk tuning. (Results adapted from doctoral research)"><img src="assets/Occupancy.jpg" class="img-fluid figure-img" alt="DFT-grounded descriptors and statistical occupancy align with experimental Raman and Monte Carlo benchmarks without heavy bulk tuning. (Results adapted from doctoral research)"></a></p>
+<figcaption>DFT-grounded descriptors and statistical occupancy align with experimental Raman and Monte Carlo benchmarks without heavy bulk tuning. (Results adapted from doctoral research)</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</section>
+</section>
+<section id="periodic-electronic-structure-exploratory" class="level2">
+<h2 class="anchored" data-anchor-id="periodic-electronic-structure-exploratory">Periodic Electronic Structure (Exploratory)</h2>
+<p>Beyond multiphase hydrate and kinetic modeling, I bring hands-on experience in periodic DFT calculations using Quantum ESPRESSO on Linux—analyzing band structures and density of states for Ge, Zr, and Ge–Zr co-doped <span class="math inline">\(\text{Fe}_2\text{O}_3\)</span> to evaluate electronic and charge-transfer effects for <span class="math inline">\(\text{H}_2\)</span> production.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="assets/fe2o3_bands.png" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Spin-polarized electronic band structure and spin-up / spin-down density of states (DOS) for \text{Fe}_2\text{O}_3 from exploratory periodic DFT calculations (Quantum ESPRESSO), showing band-gap and spin-channel electronic structure near the Fermi level."><img src="assets/fe2o3_bands.png" class="img-fluid figure-img" alt="Spin-polarized electronic band structure and spin-up / spin-down density of states (DOS) for \text{Fe}_2\text{O}_3 from exploratory periodic DFT calculations (Quantum ESPRESSO), showing band-gap and spin-channel electronic structure near the Fermi level."></a></p>
+<figcaption>Spin-polarized electronic band structure and spin-up / spin-down density of states (DOS) for <span class="math inline">\(\text{Fe}_2\text{O}_3\)</span> from exploratory periodic DFT calculations (Quantum ESPRESSO), showing band-gap and spin-channel electronic structure near the Fermi level.</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+<section id="doctoral-dissertation" class="level2">
+<h2 class="anchored" data-anchor-id="doctoral-dissertation">Doctoral Dissertation</h2>
+<p><strong>Title:</strong> <em>De-escalating Parametric Structure of Gas Hydrate Phase Equilibrium</em></p>
+<p><strong>Institution:</strong> <em>Department of Chemical Engineering, Indian Institute of Technology - Kharagpur (2024)</em></p>
+<p><strong>Output:</strong> 10+ peer-reviewed <a href="./publications.html">publications</a>.</p>
+<p><strong>References</strong></p>
+<ol type="1">
+<li>Dehaghani, A. H. S., &amp; Badizad, M. H. (2016). Thermodynamic modeling of gas hydrate formation in presence of thermodynamic inhibitors with a new association equation of state. Fluid Phase Equilibria, 427, 328-339.</li>
+</ol>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+      &nbsp;
+    </div>   
+    <div class="nav-footer-center">
+<p>© 2026 Harshal J. Dongre • Built with Quarto</p>
+</div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>

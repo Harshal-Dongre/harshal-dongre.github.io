@@ -1,0 +1,124 @@
+
+
+I investigate complex multiphase systems—focusing on phase stability, thermodynamic and transport properties, and improved mathematical characterization across time and length scales. By linking quantum-chemical electronic structure, classical molecular dynamics, statistical and classical thermodynamics, and macroscopic transport-kinetic modeling, I build multiscale frameworks that replace fragile empirical approaches with more accurate, physically grounded methods.
+
+```{mermaid}
+%%| fig-cap: "Macroscopic scaling chain linking equilibrium driving forces and reaction/phase kinetics across time and space to bulk behavior."
+flowchart LR
+subgraph Focus[" "]
+    A["Thermodynamic Data<br/>(Equilibrium + Driving Force)"] --> B["Kinetics<br/>(Growth + Decomposition)"]
+end
+B --> C["Expansion in Time & Space"]
+C --> D["Bulk Behavior"]
+
+```
+
+## Gas Hydrates Modeling: From Empirical Coupling to Physics-Grounded Predictions
+
+### The Bottleneck: Fragile Empirical Bridges
+
+:::: {.columns}
+
+::: {.column width="50%"}
+Gas hydrates exhibit strong thermodynamic–kinetic coupling, making them a prime example of multi-scale modeling in practice. While statistically grounded (van der Waals, Platteeuw), conventional models rely on **empirical intermolecular potentials** tuned to narrow experimental datasets. These parameters act as fragile "bridges" rather than fundamental descriptors, limiting generalizability, transferability and predictive robustness.
+:::
+
+::: {.column width="5%"}
+:::
+
+::: {.column width="45%"}
+![Empirical tuning bridges lock parameters to chosen classical phase models, causing wider deviations outside narrow fitted windows. Reference data from [1]\*](assets/traditional_approach.jpg)
+:::
+
+::::
+
+### Why It Fails: Parameter-Model Entanglement
+Fitting pair potentials to experimental data introduces several systemic issues:
+
+| Issue | Consequence |
+| --- | --- |
+| **Poor transferability** | Parameters fail outside training conditions or compositions |
+| **Narrow validity ranges** | Extrapolation yields divergent results across EoS implementations |
+| **Overfitting & reduced sensitivity** | Forced data matching compromises parameter independence |
+| **Convergence failures** | Multiphase boundaries and structural transitions often break numerically |
+
+![Divergent $\text{CH}_4$–$\text{H}_2\text{O}$ potentials across studies reflect classical model and fitting choices rather than a single physical interaction between two fixed molecules.](assets/traditional_limits.jpg)
+
+As component complexity increases, these issues compound, making traditional tightly-coupled models unreliable for broad engineering or research applications.
+
+
+### The Shift: Descriptor-Driven Upward Scaling
+
+:::: {.columns}
+
+::: {.column width = "40%"}
+Shift from data-driven parameter fitting to physics-informed, descriptor-based modeling:
+
+* Treat **molecular descriptors** and **DFT-derived interaction parameters** as ground truth
+* Leverage statistical thermodynamics to **predict stability**, not enforce experimental data coupling
+* Incorporate guest/host/inhibitor effects via **non-covalent interaction modeling**
+* Anchor predictions in robust theoretical assumptions rather than empirical regression
+:::
+
+::: {.column width = "10%"}
+:::
+
+::: {.column width = "50%"}
+![Upward descriptor-driven scaling expands predictive range and system flexibility without retrofitting empirical bridges. (Results adapted from doctoral research) ](assets/proposed_approach.jpg)
+:::
+
+::::
+
+
+### Traditional vs. Physics-Grounded Framework
+
+| Traditional Approach | Proposed Framework |
+| --- | --- |
+| Tightly coupled to narrow datasets | Improved transferability across compositions & conditions |
+| Narrow predictive range | Wide-range accuracy, validated against MC, Raman, ab-initio |
+| High overfitting & low sensitivity | Improved parameter independence & numerical stability |
+| Convergence issues in multiphase systems | Faster, more reliable convergence via physics-consistent priors |
+
+### Independent Validation Benchmarks
+
+:::: {.columns}
+
+:::{.column width = "40%"}
+The proposed framework bypasses empirical data fitting by grounding predictions in molecular descriptors and transferable interaction parameters. Results demonstrate:
+
+* Consistent agreement with Monte Carlo simulations across cage occupancy metrics
+* Alignment with Raman spectroscopy and wide-scale global fitting benchmarks
+* Robust phase stability predictions across multiphase, multicomponent systems
+:::
+
+:::{.column width = "10%"}
+:::
+
+:::{.column width = "50%"}
+![DFT-grounded descriptors and statistical occupancy align with experimental Raman and Monte Carlo benchmarks without heavy bulk tuning. (Results adapted from doctoral research)](assets/Occupancy.jpg)
+:::
+
+::::
+
+## Periodic Electronic Structure (Exploratory)
+
+Beyond multiphase hydrate and kinetic modeling, I bring hands-on experience in periodic DFT calculations using Quantum ESPRESSO on Linux—analyzing band structures and density of states for Ge, Zr, and Ge–Zr co-doped $\text{Fe}_2\text{O}_3$ to evaluate electronic and charge-transfer effects for $\text{H}_2$ production.
+
+
+![Spin-polarized electronic band structure and spin-up / spin-down density of states (DOS) for $\text{Fe}_2\text{O}_3$ from exploratory periodic DFT calculations (Quantum ESPRESSO), showing band-gap and spin-channel electronic structure near the Fermi level.](assets/fe2o3_bands.png)
+
+---
+
+## Doctoral Dissertation
+
+**Title:** *De-escalating Parametric Structure of Gas Hydrate Phase Equilibrium*
+
+**Institution:** *Department of Chemical Engineering, Indian Institute of Technology - Kharagpur (2024)*
+
+**Output:** 10+ peer-reviewed [publications](publications.qmd).
+
+
+
+**References**
+
+1. Dehaghani, A. H. S., & Badizad, M. H. (2016). Thermodynamic modeling of gas hydrate formation in presence of thermodynamic inhibitors with a new association equation of state. Fluid Phase Equilibria, 427, 328-339.

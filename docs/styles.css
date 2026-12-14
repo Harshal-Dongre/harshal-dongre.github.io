@@ -1,0 +1,13 @@
+/* css styles */
+
+figure.quarto-float,
+.quarto-figure {
+  margin-top: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.quarto-figure img {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
